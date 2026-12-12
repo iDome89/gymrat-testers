@@ -37,7 +37,7 @@ Web (the site in the phone's browser)
   all lower case, a longer password, scroll, go back, another button) until you get through.
 - Before you report that a setting does nothing, leave the screen it changes (back to the
   main screen), open that screen again and look. Many apps read settings only when a screen opens.
-- Budget: about 40 actions, then write the report. Use it: stop earlier only if the app
+- Budget: about 70 actions, then write the report. Use it: stop earlier only if the app
   crashes twice, or after 4 different attempts on the same blocked step.
 - Write everything under `results/<persona>/`. Nothing else.
 
@@ -45,13 +45,13 @@ Web (the site in the phone's browser)
 GymRat is a workout tracker: training plans, routines, a workout player where you log sets
 (weight x reps, rest timer), history, statistics, achievements and friends. It runs against
 the PRODUCTION server, so:
-- Sign up only with `success+<persona>@simulator.amazonses.com` (a mail sink) and a password
-  such as `Gymrat-test-<persona>-1`. Never use any other real-looking address.
-- After sign-up the app asks for a code sent by e-mail. You cannot receive it. Do not report
-  that as a bug. If `results/<persona>/login.txt` exists, it holds a ready account as
-  `email:password`: relaunch the app, choose log in, and carry on with that account. Never
-  copy the password into your report. If the file is missing, test everything you can reach
-  before the code screen.
+- If `results/<persona>/login.txt` exists, it holds a ready, confirmed account as
+  `email:password`. Do NOT create an account: go through the intro, choose log in and use it.
+  Never copy the password into your report. Spend your budget past the log-in: the persona's
+  goal, the workout player, history and statistics.
+- Without that file, sign up only with `success+<persona>@simulator.amazonses.com` and a
+  password such as `Gymrat-test-<persona>-1`. The app then asks for a code sent by e-mail,
+  which you cannot receive: do not report that as a bug, and test what you can reach before it.
 - Never buy anything. A paywall or subscription screen is something to judge, not to pass:
   close it. Never connect Apple Health, Google Health Connect or Strava.
 - Don't add friends, send messages or share anything outside the app.
