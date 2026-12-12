@@ -4,6 +4,7 @@
 set -uo pipefail
 : "${UDID:?}"
 mkdir -p "results/$PERSONA"
+bash scripts/gymrat_login.sh
 for h in $BLOCK_HOSTS; do
   if curl -s -m 6 -o /dev/null "https://$h/"; then echo "$h reachable: aborting"; exit 1; fi
 done

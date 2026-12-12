@@ -6,6 +6,7 @@
 set -uo pipefail
 adb wait-for-device
 mkdir -p "results/$PERSONA"
+bash scripts/gymrat_login.sh
 # 1. Blocked hosts must not resolve to a real IP from inside the emulator
 for h in $BLOCK_HOSTS; do
   ip=$(adb shell ping -c 1 -W 2 "$h" 2>&1 | head -1 | grep -oE '\(([0-9]{1,3}\.){3}[0-9]{1,3}\)' | tr -d '()')
