@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Starts a GymRat test run: 2 Android + 2 iOS personas on the prebuilt apps (built from GymRat main
+# Starts a GymRat test run (full scan: ANDROID=tomas,kasia,lukas,marco,dan IOS=claire,sofia,helga,emma,zsofi BRIEF=briefs/gymrat-full.md) on the prebuilt apps (built from GymRat main
 # and uploaded to the private app repo's release "qa-testers-build"). Then: bash scripts/collect.sh <run id>
 set -euo pipefail
 REL=qa-testers-build
