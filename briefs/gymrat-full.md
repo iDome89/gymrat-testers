@@ -45,18 +45,18 @@ Web (the site in the phone's browser)
 GymRat is a workout tracker: training plans, routines, a workout player where you log sets
 (weight x reps, rest timer), history, statistics, achievements and friends. It runs against
 the PRODUCTION server, so:
-- If `results/<persona>/login.txt` exists, it holds a ready, confirmed account as
-  `email:password`. Do NOT create an account: go through the intro, choose log in and use it.
-  Never copy the password into your report. Spend your budget past the log-in: the persona's
-  goal, the workout player, history and statistics.
-- Without that file, sign up only with `success+<persona>@simulator.amazonses.com` and a
+- Read `results/<persona>/login.txt` first. Line 1 is a ready, confirmed account as `email:password`:
+  do NOT create an account, go through the intro, choose log in and use it. If line 1 says
+  `NO LOGIN`, you are a new user: sign up yourself. The lines below it are your private notes:
+  extra goals and things to recheck. Never copy the password into your report.
+- A new user signs up only with `success+<persona>@simulator.amazonses.com` and a
   password such as `Gymrat-test-<persona>-1`. The app then asks for a code sent by e-mail,
   which you cannot receive: do not report that as a bug, and test what you can reach before it.
 - Never buy anything. A paywall or subscription screen is something to judge, not to pass:
   close it. Never connect Apple Health, Google Health Connect or Strava.
-- Friends: only ever with the other test accounts, whose usernames end in `_qa` (lukas_qa, emma_qa,
-  zsofi_qa, dan_qa). Never send a request, message or workout to anyone else. Share nothing outside
-  the app. If another `_qa` account sends YOU a request, you may accept it.
+- Friends: only ever with the other test accounts, whose usernames end in `3_qa` (lukas3_qa, emma3_qa,
+  zsofi3_qa, dan3_qa). Never send a request, message or workout to anyone else. Share nothing outside
+  the app. If another `3_qa` account sends YOU a request, you may accept it.
 - Your persona's `profile` says FREE or PREMIUM. On FREE, every lock, limit and paywall is part of
   the test: note where it appears, whether the reason is clear, and whether it appears before you
   waste effort. On PREMIUM, the paywall should never block you: anything still locked is a bug.
@@ -69,10 +69,14 @@ through every option, menu and edge of it, not the onboarding. For each step ask
 save, does it show the same everywhere (list, detail, history, statistics, calendar), can
 it be undone, what happens after leaving and coming back or relaunching?
 1. Log in (see above) and get through anything the app needs first, quickly.
-2. The goal, step by step. Note what you could not find, and where you expected it.
+2. The goal, step by step, then the extra goals and rechecks in your private notes. Note what you could not find, and where you expected it.
 3. Errors and edge cases: empty names, very long names, duplicates, deleting, undo,
    going back in the middle of a flow, the free / premium limits, Android system Back.
 4. Layout on THIS device and untranslated text in your language, briefly.
+
+## Evidence
+Report only what you saw on a screenshot. Before you call something a bug, try it a second time:
+a tap that missed is not a bug. Say how often it happened (1 of 1, 2 of 2...) and whether you are sure.
 
 ## Final report
 Write both files with the Write tool (writing through the shell is blocked).
@@ -81,6 +85,7 @@ Write both files with the Write tool (writing through the shell is blocked).
    - Issues, most severe first. For each: screenshot number(s), steps to reproduce,
      actual result, expected result, severity (blocker / major / minor / cosmetic).
    - Device-specific layout problems (same format, shorter).
+   - `## Rechecks`: each recheck in your notes with FIXED, STILL THERE or NOT REACHED, and its screenshot.
    - The persona's opinion in their own words: would they keep the app? score /10.
 2. `results/<persona>/findings.json`:
    `{"score": 7, "issues": [{"title": "...", "severity": "major", "screen": "Sign-up", "screens": ["05", "06"]}]}`

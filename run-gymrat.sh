@@ -6,6 +6,7 @@ REL=qa-testers-build
 DL="gh release download $REL -R GymRat-app/gymrat_v2_app --clobber"
 gh workflow run agent-testers.yml \
   -f app_id=com.sudetechstudio.gymrat \
+  -f model="${MODEL:-claude-opus-5-6}" \
   -f brief="${BRIEF:-briefs/gymrat.md}" \
   -f android_personas="${ANDROID:-tomas,marco}" \
   -f ios_personas="${IOS:-jake,helga}" \
