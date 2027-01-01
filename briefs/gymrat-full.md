@@ -55,7 +55,7 @@ the PRODUCTION server, so:
 - Never buy anything. A paywall or subscription screen is something to judge, not to pass:
   close it. Never connect Apple Health, Google Health Connect or Strava.
 - Friends: only ever with the other test accounts, whose usernames end in `3_qa` (lukas3_qa, emma3_qa,
-  zsofi3_qa, dan3_qa). Never send a request, message or workout to anyone else. Share nothing outside
+  zsofi3_qa, dan3_qa, sam3_qa). Never send a request, message or workout to anyone else. Share nothing outside
   the app. If another `3_qa` account sends YOU a request, you may accept it.
 - Your persona's `profile` says FREE or PREMIUM. On FREE, every lock, limit and paywall is part of
   the test: note where it appears, whether the reason is clear, and whether it appears before you

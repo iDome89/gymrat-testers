@@ -75,31 +75,30 @@
   {
     "id": "grace",
     "platform": "android",
-    "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
-    "goal": "Read every screen and complete one task without zooming.",
+    "profile": "Retired nurse, 74, low vision, Android's largest font (200%), pounds. FREE account.",
+    "goal": "LARGEST TEXT PLAYER (Android): log a full workout at 200% font: set numbers, kg/lb, reps, ticks, intensity letters, card header, keypad, rest timer, finish and summary. Then body measurements and the delete-account dialog (open it, do NOT confirm).",
     "locale": "en-US",
     "geo": [
-      41.8781,
-      -87.6298
+      40.7128,
+      -74.006
     ],
     "device": {
       "name": "Pixel 7, Android 14, 200% font",
       "profile": "pixel_7",
       "android_api": 34,
       "font_scale": 2.0,
-      "theme": "light",
-      "increase_contrast": true
+      "theme": "light"
     }
   },
   {
     "id": "lucia",
     "platform": "android",
-    "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
-    "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
-    "locale": "es-ES",
+    "profile": "Mexican teacher, 47, uses the family tablet. FREE account.",
+    "goal": "TABLET: go through every tab, the player, charts and sheets on the big screen; look for stretched, tiny or unreachable layouts.",
+    "locale": "es-MX",
     "geo": [
-      40.4168,
-      -3.7038
+      19.4326,
+      -99.1332
     ],
     "device": {
       "name": "Pixel Tablet, Android 14",
@@ -219,12 +218,12 @@
   {
     "id": "noah",
     "platform": "ios",
-    "profile": "Sales rep, 41, big iPhone, the largest standard text size, always in a hurry.",
-    "goal": "Do the main task quickly between two meetings.",
+    "profile": "Sales rep, 41, pounds, big iPhone. FREE account, never logged a workout.",
+    "goal": "FIRST WORKOUT (iPhone): your first workout straight after login, including the quick tutorial: every tap must work. Then supersets, plates, warm-up sets, rest timer while another app is open, finish, and a second workout.",
     "locale": "en-US",
     "geo": [
-      30.2672,
-      -97.7431
+      40.7128,
+      -74.006
     ],
     "device": {
       "simulator": "iPhone 16 Pro Max",
@@ -287,12 +286,12 @@
   {
     "id": "sven",
     "platform": "ios",
-    "profile": "Retired engineer, 80, reads Swedish, the largest accessibility text on a small iPhone.",
-    "goal": "Complete one task: every button must stay readable and reachable.",
-    "locale": "sv-SE",
+    "profile": "Retired German engineer, 80, the largest accessibility text on a small iPhone. FREE account.",
+    "goal": "LARGEST TEXT (iPhone): log a workout with the keypad, build a routine, add a body measurement with a decimal comma, read the Guide and settings. Everything must stay readable and reachable.",
+    "locale": "de-DE",
     "geo": [
-      59.3293,
-      18.0686
+      52.52,
+      13.405
     ],
     "device": {
       "simulator": "iPhone SE (3rd generation)",
@@ -306,12 +305,12 @@
   {
     "id": "giulia",
     "platform": "ios",
-    "profile": "Lawyer, 55, reads Italian, larger accessibility text, reads every word.",
-    "goal": "Read every screen, including the fine print, and check that no text is cut off.",
+    "profile": "Italian lawyer, 55, reads every word. FREE account, never had Premium.",
+    "goal": "FINE PRINT: every paywall, offer, trial and limit (length, price afterwards, when it renews, how to cancel), privacy and legal pages, account deletion text. Is every promise clear and consistent? Never buy.",
     "locale": "it-IT",
     "geo": [
-      41.9028,
-      12.4964
+      45.4642,
+      9.19
     ],
     "device": {
       "simulator": "iPhone 16 Plus",
@@ -322,35 +321,37 @@
   },
   {
     "id": "minjun",
-    "platform": "ios",
-    "profile": "Architect, 33, reads Korean, big iPad with small text, likes dense layouts.",
-    "goal": "Use the app on the big screen and report wasted space or stretched layouts.",
+    "platform": "android",
+    "profile": "Korean architect, 33, heavy Statistics user. PREMIUM account with about two months of past workouts.",
+    "goal": "STATISTICS DEEP CHECK (premium): pick three past workouts, add up sets and volume by hand, and compare with History, exercise analytics, heatmap, Overall and the PR calculator, including one-arm exercises. Then edit one workout and check every number follows.",
     "locale": "ko-KR",
     "geo": [
-      37.5665,
-      126.978
+      35.1796,
+      129.0756
     ],
     "device": {
-      "simulator": "iPad Pro 13-inch (M4)",
-      "ios": 18,
-      "text_size": "small",
+      "name": "Pixel 7, Android 15",
+      "profile": "pixel_7",
+      "android_api": 35,
+      "font_scale": 1.0,
       "theme": "dark"
     }
   },
   {
     "id": "wei",
-    "platform": "ios",
-    "profile": "Accountant, 45, reads Simplified Chinese, careful, checks every number.",
-    "goal": "Complete the main task and check translations, dates and number formats.",
+    "platform": "android",
+    "profile": "Chinese accountant, 45, checks every number. FREE account with a few past workouts.",
+    "goal": "LANGUAGE + NUMBERS (Chinese): read every main screen in Chinese, then check that sets, volume, dates and durations agree between the workout summary, History, the exercise detail and Statistics.",
     "locale": "zh-CN",
     "geo": [
       31.2304,
       121.4737
     ],
     "device": {
-      "simulator": "iPhone 16e",
-      "ios": 18,
-      "text_size": "extra-large",
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
       "theme": "light"
     }
   },
@@ -372,17 +373,19 @@
   },
   {
     "id": "amelie",
-    "platform": "web",
-    "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
-    "goal": "Understand the main offer and compare the options before deciding.",
+    "platform": "android",
+    "profile": "French night nurse, 34, one hand, dark mode. PREMIUM account.",
+    "goal": "PROGRAMS + SWAPS (premium): join a program, train a day, swap an exercise in this workout, for the plan and everywhere, and check that ticked sets survive. Open and close header menus quickly while screens change: the app must never go blank.",
     "locale": "fr-FR",
     "geo": [
       45.764,
       4.8357
     ],
     "device": {
-      "name": "Pixel 7, Chrome (Chromium)",
-      "emulate": "Pixel 7",
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
       "theme": "dark"
     }
   },
@@ -722,8 +725,8 @@
   {
     "id": "oliver",
     "platform": "android",
-    "profile": "German engineer, 41, brand-new phone with the newest Android. FREE account, never logged a workout.",
-    "goal": "NEWEST ANDROID: walk through every tab and most inner screens with the system Back (button and edge swipe), log one short workout and leave two sets unticked, then compare the summary, History and Statistics. Also try the exercise Library: search, filters, an exercise's video, history and records.",
+    "profile": "German strength coach, 41, brand-new phone with the newest Android, trains clients after work.",
+    "goal": "Work through the private notes next to your login, step by step, and judge every screen as a busy coach. Use the system Back (button and edge swipe) all the way.",
     "locale": "de-DE",
     "geo": [
       52.52,
@@ -788,6 +791,218 @@
       "android_api": 34,
       "font_scale": 1.0,
       "theme": "dark"
+    }
+  },
+  {
+    "id": "irina",
+    "platform": "android",
+    "profile": "Russian translator, 36, spots clumsy wording and cut-off labels. FREE account.",
+    "goal": "LANGUAGE (Russian): open every tab and most inner screens and read every label: untranslated text, plurals after numbers (1, 3, 5, 21), dates, decimal commas, cut-off buttons. Log one short workout.",
+    "locale": "ru-RU",
+    "geo": [
+      55.7558,
+      37.6173
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "milan",
+    "platform": "android",
+    "profile": "Slovak electrician, 39, cheap small phone. FREE account.",
+    "goal": "SMALL SCREEN + BACK: on a small phone walk through every tab and inner screen and leave each one with the system Back, including History, Export, Swap everywhere, the routine editor and the player. Back must go one step back, never close the app or lose edits.",
+    "locale": "sk-SK",
+    "geo": [
+      48.7164,
+      21.2611
+    ],
+    "device": {
+      "name": "Small phone, Android 13",
+      "profile": "Nexus 5",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "piotr",
+    "platform": "android",
+    "profile": "Polish courier, 28, always in a hurry, leaves everything half done. FREE account.",
+    "goal": "INTERRUPTIONS: start a workout, leave the app, lock the phone, relaunch, come back; leave two sets unticked, tick one set without reps, finish. The summary, History, share card and Statistics must all agree and explain what was dropped.",
+    "locale": "pl-PL",
+    "geo": [
+      50.0647,
+      19.945
+    ],
+    "device": {
+      "name": "Pixel 6, Android 15",
+      "profile": "pixel_6",
+      "android_api": 35,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "laszlo",
+    "platform": "android",
+    "profile": "Hungarian teacher, 52, careful and slow. FREE account.",
+    "goal": "CALENDAR + REMINDERS: plan routines on days, move and remove them, check reminder and notification settings, the streak and the calendar after logging a workout. Then create, edit and delete a superset routine.",
+    "locale": "hu-HU",
+    "geo": [
+      47.4979,
+      19.0402
+    ],
+    "device": {
+      "name": "Pixel 6, Android 14, 130% font",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "haruto",
+    "platform": "android",
+    "profile": "Japanese developer, 27, tries to break things. FREE account.",
+    "goal": "ODD INPUT: very long names, emoji, empty fields, 0, decimals with comma and dot, huge weights and reps, negative values, duplicates, double taps on save, in exercises, routines, sets, notes, measurements and profile.",
+    "locale": "ja-JP",
+    "geo": [
+      34.6937,
+      135.5023
+    ],
+    "device": {
+      "name": "Pixel 7, Android 16",
+      "profile": "pixel_7",
+      "android_api": 36,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "rafael",
+    "platform": "android",
+    "profile": "Brazilian student, 20, moves between Wi-Fi and a bad connection. FREE account.",
+    "goal": "WEAK NETWORK + SOCIAL: with a flaky connection open Friends, chat and Inbox, programs and videos, then log a workout. Look for endless loaders, lost messages, double sends and missing error messages.",
+    "locale": "pt-BR",
+    "geo": [
+      -22.9068,
+      -43.1729
+    ],
+    "device": {
+      "name": "Pixel 6, Android 14, flaky network",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark",
+      "network": "flaky"
+    }
+  },
+  {
+    "id": "hana",
+    "platform": "android",
+    "profile": "Czech beginner, 24, wants to build muscle at the back. NEW USER without an account.",
+    "goal": "ONBOARDING (Android): first install, choose glutes/lower body as focus and 2 or 3 training days, go back and change answers, and check that the plan you get fits them. Judge the paywall's trial terms and close it. Sign up until the e-mail code screen.",
+    "locale": "cs-CZ",
+    "geo": [
+      50.0755,
+      14.4378
+    ],
+    "device": {
+      "name": "Pixel 7, Android 13",
+      "profile": "pixel_7",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "sam",
+    "platform": "ios",
+    "profile": "British student, 20, gets invited by friends. FREE account.",
+    "goal": "FRIENDS FIRST TIME: open Friends for the first time, the welcome sheet, invite code, search, empty states, your own name and tag, privacy, badges. Then share a workout card through the share sheet (open, then cancel).",
+    "locale": "en-GB",
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "camille",
+    "platform": "ios",
+    "profile": "French runner, 30, new to weights. NEW USER without an account.",
+    "goal": "ONBOARDING (iPhone SE): the whole first install on a small screen, choosing OWN WAY instead of a plan where offered, back and forth, relaunch in the middle, the paywall, then sign-up until the e-mail code screen.",
+    "locale": "fr-FR",
+    "geo": [
+      45.764,
+      4.8357
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "carlos",
+    "platform": "ios",
+    "profile": "Mexican musician, 26, collects routines. FREE account.",
+    "goal": "ROUTINES + EXERCISES (iPhone): create folders/routines, pin and reorder, duplicate, rename, own exercise with photo skipped, supersets, rest times; edit a past workout and check Statistics follow.",
+    "locale": "es-MX",
+    "geo": [
+      19.4326,
+      -99.1332
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "katka",
+    "platform": "ios",
+    "profile": "Slovak designer, 32, notices every misaligned pixel. PREMIUM account with about two months of past workouts.",
+    "goal": "VISUAL CHECK (premium): every tab and sheet in LIGHT mode, then dark: contrast, clipping, overlaps, inconsistent buttons, animations, share cards, Home editor and the Monthly Wrap.",
+    "locale": "sk-SK",
+    "geo": [
+      48.7164,
+      21.2611
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ewa",
+    "platform": "ios",
+    "profile": "Polish client of a coach, 35, follows what the coach sends.",
+    "goal": "Work through the private notes next to your login first, step by step. Then the INBOX: messages, requests, notifications and badges, and what each tap opens.",
+    "locale": "pl-PL",
+    "geo": [
+      50.0647,
+      19.945
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
     }
   }
 ]
