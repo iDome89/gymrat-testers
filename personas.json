@@ -754,5 +754,40 @@
       "font_scale": 1.0,
       "theme": "dark"
     }
+  },
+  {
+    "id": "ines",
+    "platform": "ios",
+    "profile": "Portuguese physiotherapist, 37, trains at home with dumbbells. FREE account, never logged a workout.",
+    "goal": "Work through the private notes next to your login first. Then LIBRARY + OWN EXERCISES: search and filter exercises, create your own exercise, edit and delete it, pin and reorder routines.",
+    "locale": "pt-PT",
+    "geo": [
+      38.7223,
+      -9.1393
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "nina",
+    "platform": "android",
+    "profile": "Slovak personal trainer, 29, runs everything from the phone between sessions.",
+    "goal": "Work through the private notes next to your login, step by step, and judge every screen as a busy trainer.",
+    "locale": "sk-SK",
+    "geo": [
+      48.1486,
+      17.1077
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   }
 ]
