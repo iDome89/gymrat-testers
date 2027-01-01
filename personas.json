@@ -5,8 +5,17 @@
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
     "goal": "Create an account and set up her first item without help.",
     "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
   },
   {
     "id": "malik",
@@ -14,8 +23,17 @@
     "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
     "goal": "Reach the main feature as fast as possible, skipping optional steps.",
     "locale": "en-US",
-    "geo": [40.7128, -74.006],
-    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      40.7128,
+      -74.006
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "layla",
@@ -23,8 +41,17 @@
     "profile": "Pharmacist, 39, reads Arabic, expects every screen to flow right to left.",
     "goal": "Do the main task end to end and check that text, icons and arrows are mirrored.",
     "locale": "ar-EG",
-    "geo": [30.0444, 31.2357],
-    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "kenji",
@@ -32,8 +59,18 @@
     "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
     "goal": "Finish the main task in short sessions, leaving the app and coming back.",
     "locale": "ja-JP",
-    "geo": [35.6762, 139.6503],
-    "device": {"name": "Pixel 4, Android 11", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
+    "geo": [
+      35.6762,
+      139.6503
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark",
+      "network": "flaky"
+    }
   },
   {
     "id": "grace",
@@ -41,8 +78,18 @@
     "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
     "goal": "Read every screen and complete one task without zooming.",
     "locale": "en-US",
-    "geo": [41.8781, -87.6298],
-    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
+    "geo": [
+      41.8781,
+      -87.6298
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, 200% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 2.0,
+      "theme": "light",
+      "increase_contrast": true
+    }
   },
   {
     "id": "lucia",
@@ -50,8 +97,17 @@
     "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
     "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
     "locale": "es-ES",
-    "geo": [40.4168, -3.7038],
-    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+    "geo": [
+      40.4168,
+      -3.7038
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   },
   {
     "id": "ravi",
@@ -59,8 +115,17 @@
     "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
     "goal": "Understand what the app is for and finish one task without English.",
     "locale": "hi-IN",
-    "geo": [28.6139, 77.209],
-    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light"}
+    "geo": [
+      28.6139,
+      77.209
+    ],
+    "device": {
+      "name": "Small phone, Android 10",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "olga",
@@ -68,8 +133,17 @@
     "profile": "Translator, 36, reads Russian, spots clumsy wording and cut-off labels.",
     "goal": "Go through every settings screen and check that each label fits.",
     "locale": "ru-RU",
-    "geo": [55.7558, 37.6173],
-    "device": {"name": "Pixel 5, Android 12", "profile": "pixel_5", "android_api": 31, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      55.7558,
+      37.6173
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "felipe",
@@ -77,8 +151,18 @@
     "profile": "Delivery rider, 27, reads Portuguese, red-green color blind, cheap phone, taps fast between deliveries.",
     "goal": "Get to the main feature as fast as possible and use it twice in a row.",
     "locale": "pt-BR",
-    "geo": [-23.5505, -46.6333],
-    "device": {"name": "Pixel 3a, Android 12", "profile": "pixel_3a", "android_api": 31, "font_scale": 1.15, "theme": "light", "color_filter": "deuteranopia"}
+    "geo": [
+      -23.5505,
+      -46.6333
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
   },
   {
     "id": "mehmet",
@@ -86,8 +170,17 @@
     "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
     "goal": "Fill every text field with Turkish characters, emoji and very long text.",
     "locale": "tr-TR",
-    "geo": [41.0082, 28.9784],
-    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      41.0082,
+      28.9784
+    ],
+    "device": {
+      "name": "Pixel 8, Android 15",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "clara",
@@ -95,8 +188,16 @@
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
     "goal": "Explore the app and judge whether it is worth paying for.",
     "locale": "fr-FR",
-    "geo": [48.8566, 2.3522],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      48.8566,
+      2.3522
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "jonas",
@@ -104,8 +205,16 @@
     "profile": "Engineer, 45, uses an iPad with a large accessibility text size.",
     "goal": "Complete the main task, then try to break it with odd inputs.",
     "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "accessibility-extra-large", "theme": "dark"}
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "simulator": "iPad Air 11-inch (M2)",
+      "ios": 18,
+      "text_size": "accessibility-extra-large",
+      "theme": "dark"
+    }
   },
   {
     "id": "noah",
@@ -113,8 +222,16 @@
     "profile": "Sales rep, 41, big iPhone, the largest standard text size, always in a hurry.",
     "goal": "Do the main task quickly between two meetings.",
     "locale": "en-US",
-    "geo": [30.2672, -97.7431],
-    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "extra-extra-extra-large", "theme": "light"}
+    "geo": [
+      30.2672,
+      -97.7431
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "extra-extra-extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "yuki",
@@ -122,8 +239,16 @@
     "profile": "Student, 20, reads Japanese, dark mode, expects a polished app.",
     "goal": "Explore everything and decide whether she would recommend it to a friend.",
     "locale": "ja-JP",
-    "geo": [34.6937, 135.5023],
-    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "medium", "theme": "dark"}
+    "geo": [
+      34.6937,
+      135.5023
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "medium",
+      "theme": "dark"
+    }
   },
   {
     "id": "amira",
@@ -131,8 +256,16 @@
     "profile": "Product manager, 31, reads Arabic, expects a mirrored right-to-left layout.",
     "goal": "Complete the main task and check that navigation, icons and numbers read right to left.",
     "locale": "ar-SA",
-    "geo": [24.7136, 46.6753],
-    "device": {"simulator": "iPhone 16 Pro", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      24.7136,
+      46.6753
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "mateo",
@@ -140,8 +273,16 @@
     "profile": "Musician, 26, reads Spanish, holds an iPad mini in one hand.",
     "goal": "Use the main feature, leave the app in the middle of it, then come back.",
     "locale": "es-MX",
-    "geo": [19.4326, -99.1332],
-    "device": {"simulator": "iPad mini (A17 Pro)", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      19.4326,
+      -99.1332
+    ],
+    "device": {
+      "simulator": "iPad mini (A17 Pro)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "sven",
@@ -149,8 +290,18 @@
     "profile": "Retired engineer, 80, reads Swedish, the largest accessibility text on a small iPhone.",
     "goal": "Complete one task: every button must stay readable and reachable.",
     "locale": "sv-SE",
-    "geo": [59.3293, 18.0686],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true}
+    "geo": [
+      59.3293,
+      18.0686
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "dark",
+      "increase_contrast": true,
+      "reduce_motion": true
+    }
   },
   {
     "id": "giulia",
@@ -158,8 +309,16 @@
     "profile": "Lawyer, 55, reads Italian, larger accessibility text, reads every word.",
     "goal": "Read every screen, including the fine print, and check that no text is cut off.",
     "locale": "it-IT",
-    "geo": [41.9028, 12.4964],
-    "device": {"simulator": "iPhone 16 Plus", "ios": 18, "text_size": "accessibility-medium", "theme": "light"}
+    "geo": [
+      41.9028,
+      12.4964
+    ],
+    "device": {
+      "simulator": "iPhone 16 Plus",
+      "ios": 18,
+      "text_size": "accessibility-medium",
+      "theme": "light"
+    }
   },
   {
     "id": "minjun",
@@ -167,8 +326,16 @@
     "profile": "Architect, 33, reads Korean, big iPad with small text, likes dense layouts.",
     "goal": "Use the app on the big screen and report wasted space or stretched layouts.",
     "locale": "ko-KR",
-    "geo": [37.5665, 126.978],
-    "device": {"simulator": "iPad Pro 13-inch (M4)", "ios": 18, "text_size": "small", "theme": "dark"}
+    "geo": [
+      37.5665,
+      126.978
+    ],
+    "device": {
+      "simulator": "iPad Pro 13-inch (M4)",
+      "ios": 18,
+      "text_size": "small",
+      "theme": "dark"
+    }
   },
   {
     "id": "wei",
@@ -176,8 +343,16 @@
     "profile": "Accountant, 45, reads Simplified Chinese, careful, checks every number.",
     "goal": "Complete the main task and check translations, dates and number formats.",
     "locale": "zh-CN",
-    "geo": [31.2304, 121.4737],
-    "device": {"simulator": "iPhone 16e", "ios": 18, "text_size": "extra-large", "theme": "light"}
+    "geo": [
+      31.2304,
+      121.4737
+    ],
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "tom",
@@ -185,8 +360,15 @@
     "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
     "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
     "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
   },
   {
     "id": "amelie",
@@ -194,8 +376,15 @@
     "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
     "goal": "Understand the main offer and compare the options before deciding.",
     "locale": "fr-FR",
-    "geo": [45.764, 4.8357],
-    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
+    "geo": [
+      45.764,
+      4.8357
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
   },
   {
     "id": "lena",
@@ -203,8 +392,16 @@
     "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
     "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
     "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "light",
+      "reduce_motion": true
+    }
   },
   {
     "id": "arjun",
@@ -212,24 +409,350 @@
     "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
     "goal": "Reach the main action of the site as fast as possible and report what slows him down.",
     "locale": "en-IN",
-    "geo": [12.9716, 77.5946],
-    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+    "geo": [
+      12.9716,
+      77.5946
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light",
+      "increase_contrast": true
+    }
   },
-  {"id": "tomas", "platform": "android", "profile": "Czech student, 24, trains 4x a week, dark mode, taps fast. FREE account.", "goal": "WORKOUT PLAYER: start a routine and log a full workout. Use the rest timer (change it, skip it), add and remove sets, use a superset, swap an exercise, log a one-arm (unilateral) exercise with left/right, mark a PR (intensity), add a note, minimise the player and come back, then finish. Check the summary, history and statistics afterwards.", "locale": "cs-CZ", "geo": [50.0755, 14.4378], "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}},
-  {"id": "marco", "platform": "android", "profile": "Italian physio, 38, data-driven, larger font (130%). PREMIUM account with about two months of past workouts.", "goal": "STATISTICS (premium): go through every Statistics view: overview, older months, 'Load all', body-part heatmap, each exercise's analytics and charts, PR calculator, body measurements, the Monthly Wrap (play it fully) and the export/share cards. Check that numbers, dates and units agree between Statistics, History and the exercise detail, and that nothing premium is still locked.", "locale": "it-IT", "geo": [45.4642, 9.19], "device": {"name": "Pixel 6, Android 14, 130% font", "profile": "pixel_6", "android_api": 34, "font_scale": 1.3, "theme": "light"}},
-  {"id": "jake", "platform": "ios", "profile": "Experienced lifter, 31, big iPhone, impatient between sets, knows what he wants.", "goal": "Build his own routine (bench, squat, deadlift, rows), start it and log sets quickly with weights and reps, then finish.", "locale": "en-US", "geo": [34.0522, -118.2437], "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "large", "theme": "dark"}},
-  {"id": "helga", "platform": "ios", "profile": "German retiree, 62, back at the gym, the largest accessibility text on a small iPhone, reduce motion on. FREE account with a few past workouts.", "goal": "STATS + PROFILE (free): Statistics overview and what is locked for free, an exercise's analytics, the PR calculator and body measurements; then Profile: achievements, streak, settings, FAQ, legal pages and 'report a problem' (fill it in but do NOT send it). Everything must stay readable and reachable at this text size.", "locale": "de-DE", "geo": [48.1351, 11.582], "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "light", "reduce_motion": true}},
-  {"id": "lukas", "platform": "android", "profile": "Slovak student, 23, trains with his gym buddy, chats a lot, dark mode. FREE account.", "goal": "FRIENDS (free side): accept the pending friend request from emma3_qa, open her profile, chat with her, send a Lock in! nudge, share one of your workouts (log a short one first), check the friends badge, inbox and friends calendar. Then try adding another _qa user (dan3_qa) by username to see the free 1-friend limit and how it is explained.", "locale": "sk-SK", "geo": [48.1486, 17.1077], "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}},
-  {"id": "emma", "platform": "ios", "profile": "British office worker, 29, motivated by friends. PREMIUM account.", "goal": "FRIENDS (premium side): you sent a friend request to lukas3_qa. Check its status, search, your invite; come back to Friends during your session: when lukas accepts, open his profile, reply to his chat, answer his Lock in! and accept a workout he shares. Log a short workout and share it back. As premium you may have more friends: send requests to zsofi3_qa and dan3_qa and check the limit shown.", "locale": "en-GB", "geo": [51.5072, -0.1276], "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "large", "theme": "dark"}},
-  {"id": "kasia", "platform": "android", "profile": "Polish engineer, 34, organised, keeps exact records, fixes mistakes afterwards. FREE account.", "goal": "ROUTINES + HISTORY: build two routines of your own (one with a superset, custom rest times, reorder, rename, swap an exercise), start one and finish it. Then open History and EDIT that past workout: change weight and reps, add and delete a set, change the date or duration, add a note; check Statistics and the calendar follow. Look for the free history limit (older workouts). Delete one routine at the end.", "locale": "pl-PL", "geo": [52.2297, 21.0122], "device": {"name": "Pixel 6, Android 14", "profile": "pixel_6", "android_api": 34, "font_scale": 1.0, "theme": "light"}},
-  {"id": "sofia", "platform": "ios", "profile": "Spanish personal-trainer student, 26, plans training blocks. FREE account.", "goal": "PLANS (free): enrol in a program from the marketplace, run day 1 and finish it, look at the plan detail and progress, try Start over. Then build your own multi-week plan in the builder (2 weeks, 2 days each, copy a week, reorder days), save a draft, come back to it and finish it. Note every free-plan limit you hit and when you learn about it.", "locale": "es-ES", "geo": [40.4168, -3.7038], "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "large", "theme": "dark"}},
-  {"id": "claire", "platform": "ios", "profile": "French office worker, 27, never used a gym app, careful reader. NEW USER without an account.", "goal": "ONBOARDING (free): go through the whole first-install flow: intro, every questionnaire screen (try going back and changing answers), the plan reveal and the paywall (judge it, close it), then sign up until the e-mail code screen. Judge the wording, the order, and whether the plan you get fits your answers.", "locale": "fr-FR", "geo": [48.8566, 2.3522], "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "large", "theme": "light"}},
-  {"id": "dan", "platform": "android", "profile": "American lifter, 41, uses pounds, likes to customise everything. PREMIUM account.", "goal": "CUSTOMISATION (premium): switch units to lbs and check weights everywhere, then edit the Home screen (show/hide/reorder blocks, lift tracker), change theme, intensity levels, workout settings (rest, auto-complete, sounds), schedule and notifications, language and back, substitutions. After each change go back to where it applies and check it took effect, also after a relaunch.", "locale": "en-US", "geo": [41.8781, -87.6298], "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}},
-  {"id": "zsofi", "platform": "ios", "profile": "Hungarian student, 22, switches programs often. PREMIUM account.", "goal": "PLANS (premium): browse the marketplace including premium programs, enrol in two programs one after another, open plan details and weeks, start a workout from a plan and use substitutions (swap an exercise for this plan / everywhere), finish it, build your own plan too. Check nothing premium is still locked and that switching plans keeps your history.", "locale": "hu-HU", "geo": [47.4979, 19.0402], "device": {"simulator": "iPhone 16 Pro", "ios": 18, "text_size": "large", "theme": "light"}},
-  {"id": "viktor", "platform": "android", "profile": "Brazilian nurse, 31, first gym app, skips text, changes his mind. NEW USER without an account.", "goal": "ONBOARDING on Android (free): the whole first-install flow, choosing your OWN WAY instead of a plan where offered, going back and changing answers, system Back on every screen, leaving the app in the middle and coming back, then sign-up until the e-mail code screen.", "locale": "pt-BR", "geo": [-23.5505, -46.6333], "device": {"name": "Pixel 6, Android 14", "profile": "pixel_6", "android_api": 34, "font_scale": 1.15, "theme": "light"}},
-  {"id": "nora", "platform": "android", "profile": "Korean student, 23, trains in a basement gym with a bad connection. FREE account.", "goal": "WEAK NETWORK: log in, open every tab, start and log a full workout, leave the app mid-workout and come back, finish it, then check History, Statistics, Friends and Inbox. Look for endless spinners, lost sets, double submits and missing error messages.", "locale": "ko-KR", "geo": [37.5665, 126.978], "device": {"name": "Pixel 7, Android 14, flaky network", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark", "network": "flaky"}},
-  {"id": "ruth", "platform": "android", "profile": "Japanese retiree, 70, low vision, Android's largest font (200%). FREE account.", "goal": "LARGEST TEXT on Android: log in, go through Home, Library, Programs, Statistics, Profile and settings, log a short workout with the player and its keypad, add a body measurement. Everything must stay readable and reachable.", "locale": "ja-JP", "geo": [35.6762, 139.6503], "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light"}},
-  {"id": "bruno", "platform": "ios", "profile": "Italian barista, 28, loves badges and sharing his progress. PREMIUM account with about four months of past workouts.", "goal": "WRAPS + ACHIEVEMENTS (premium): play the yearly wrap from start to end, its card and every share format (open the share sheet, then cancel), the Monthly Wrap, all achievements, levels, streak and collectible cards. Check that the numbers agree with History and Statistics.", "locale": "it-IT", "geo": [41.9028, 12.4964], "device": {"simulator": "iPhone 16 Pro", "ios": 18, "text_size": "large", "theme": "dark"}},
-  {"id": "felix", "platform": "ios", "profile": "Austrian powerlifter, 30, logs every set exactly. FREE account, never logged a workout.", "goal": "PLAYER + KEYPAD on iPhone: your first workout ever. Log sets with the number keypad (- / + buttons, plates, the tick, intensity), supersets, add and remove sets, warm-up and drop sets, exercise video, minimise and return to the workout, rest timer, finish, then a second workout that reuses the last weights.", "locale": "de-AT", "geo": [48.2082, 16.3738], "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "large", "theme": "dark"}},
-  {"id": "adam", "platform": "ios", "profile": "British accountant, 45, careful with money and privacy. FREE account, never had Premium.", "goal": "ACCOUNT + OFFERS (free): every offer and paywall you can find and whether its terms are clear (never buy), edit your profile and photo, units and language, privacy and legal pages, notifications, export; log out and in again and check nothing is lost. At the very end delete YOUR OWN account in the app and check what the app does next.", "locale": "en-GB", "geo": [53.4808, -2.2426], "device": {"simulator": "iPhone 16e", "ios": 18, "text_size": "extra-large", "theme": "light"}}
+  {
+    "id": "tomas",
+    "platform": "android",
+    "profile": "Czech student, 24, trains 4x a week, dark mode, taps fast. FREE account.",
+    "goal": "WORKOUT PLAYER: start a routine and log a full workout. Use the rest timer (change it, skip it), add and remove sets, use a superset, swap an exercise, log a one-arm (unilateral) exercise with left/right, mark a PR (intensity), add a note, minimise the player and come back, then finish. Check the summary, history and statistics afterwards.",
+    "locale": "cs-CZ",
+    "geo": [
+      50.0755,
+      14.4378
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "marco",
+    "platform": "android",
+    "profile": "Italian physio, 38, data-driven, larger font (130%). PREMIUM account with about two months of past workouts.",
+    "goal": "STATISTICS (premium): go through every Statistics view: overview, older months, 'Load all', body-part heatmap, each exercise's analytics and charts, PR calculator, body measurements, the Monthly Wrap (play it fully) and the export/share cards. Check that numbers, dates and units agree between Statistics, History and the exercise detail, and that nothing premium is still locked.",
+    "locale": "it-IT",
+    "geo": [
+      45.4642,
+      9.19
+    ],
+    "device": {
+      "name": "Pixel 6, Android 14, 130% font",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "jake",
+    "platform": "ios",
+    "profile": "Experienced lifter, 31, big iPhone, impatient between sets, knows what he wants.",
+    "goal": "Build his own routine (bench, squat, deadlift, rows), start it and log sets quickly with weights and reps, then finish.",
+    "locale": "en-US",
+    "geo": [
+      34.0522,
+      -118.2437
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "helga",
+    "platform": "ios",
+    "profile": "German retiree, 62, back at the gym, the largest accessibility text on a small iPhone, reduce motion on. FREE account with a few past workouts.",
+    "goal": "STATS + PROFILE (free): Statistics overview and what is locked for free, an exercise's analytics, the PR calculator and body measurements; then Profile: achievements, streak, settings, FAQ, legal pages and 'report a problem' (fill it in but do NOT send it). Everything must stay readable and reachable at this text size.",
+    "locale": "de-DE",
+    "geo": [
+      48.1351,
+      11.582
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "light",
+      "reduce_motion": true
+    }
+  },
+  {
+    "id": "lukas",
+    "platform": "android",
+    "profile": "Slovak student, 23, trains with his gym buddy, chats a lot, dark mode. FREE account.",
+    "goal": "FRIENDS (free side): accept the pending friend request from emma3_qa, open her profile, chat with her, send a Lock in! nudge, share one of your workouts (log a short one first), check the friends badge, inbox and friends calendar. Then try adding another _qa user (dan3_qa) by username to see the free 1-friend limit and how it is explained.",
+    "locale": "sk-SK",
+    "geo": [
+      48.1486,
+      17.1077
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "emma",
+    "platform": "ios",
+    "profile": "British office worker, 29, motivated by friends. PREMIUM account.",
+    "goal": "FRIENDS (premium side): you sent a friend request to lukas3_qa. Check its status, search, your invite; come back to Friends during your session: when lukas accepts, open his profile, reply to his chat, answer his Lock in! and accept a workout he shares. Log a short workout and share it back. As premium you may have more friends: send requests to zsofi3_qa and dan3_qa and check the limit shown.",
+    "locale": "en-GB",
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "kasia",
+    "platform": "android",
+    "profile": "Polish engineer, 34, organised, keeps exact records, fixes mistakes afterwards. FREE account.",
+    "goal": "ROUTINES + HISTORY: build two routines of your own (one with a superset, custom rest times, reorder, rename, swap an exercise), start one and finish it. Then open History and EDIT that past workout: change weight and reps, add and delete a set, change the date or duration, add a note; check Statistics and the calendar follow. Look for the free history limit (older workouts). Delete one routine at the end.",
+    "locale": "pl-PL",
+    "geo": [
+      52.2297,
+      21.0122
+    ],
+    "device": {
+      "name": "Pixel 6, Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "sofia",
+    "platform": "ios",
+    "profile": "Spanish personal-trainer student, 26, plans training blocks. FREE account.",
+    "goal": "PLANS (free): enrol in a program from the marketplace, run day 1 and finish it, look at the plan detail and progress, try Start over. Then build your own multi-week plan in the builder (2 weeks, 2 days each, copy a week, reorder days), save a draft, come back to it and finish it. Note every free-plan limit you hit and when you learn about it.",
+    "locale": "es-ES",
+    "geo": [
+      40.4168,
+      -3.7038
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "claire",
+    "platform": "ios",
+    "profile": "French office worker, 27, never used a gym app, careful reader. NEW USER without an account.",
+    "goal": "ONBOARDING (free): go through the whole first-install flow: intro, every questionnaire screen (try going back and changing answers), the plan reveal and the paywall (judge it, close it), then sign up until the e-mail code screen. Judge the wording, the order, and whether the plan you get fits your answers.",
+    "locale": "fr-FR",
+    "geo": [
+      48.8566,
+      2.3522
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "dan",
+    "platform": "android",
+    "profile": "American lifter, 41, uses pounds, likes to customise everything. PREMIUM account.",
+    "goal": "CUSTOMISATION (premium): switch units to lbs and check weights everywhere, then edit the Home screen (show/hide/reorder blocks, lift tracker), change theme, intensity levels, workout settings (rest, auto-complete, sounds), schedule and notifications, language and back, substitutions. After each change go back to where it applies and check it took effect, also after a relaunch.",
+    "locale": "en-US",
+    "geo": [
+      41.8781,
+      -87.6298
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "zsofi",
+    "platform": "ios",
+    "profile": "Hungarian student, 22, switches programs often. PREMIUM account.",
+    "goal": "PLANS (premium): browse the marketplace including premium programs, enrol in two programs one after another, open plan details and weeks, start a workout from a plan and use substitutions (swap an exercise for this plan / everywhere), finish it, build your own plan too. Check nothing premium is still locked and that switching plans keeps your history.",
+    "locale": "hu-HU",
+    "geo": [
+      47.4979,
+      19.0402
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "viktor",
+    "platform": "android",
+    "profile": "Brazilian nurse, 31, first gym app, skips text, changes his mind. NEW USER without an account.",
+    "goal": "ONBOARDING on Android (free): the whole first-install flow, choosing your OWN WAY instead of a plan where offered, going back and changing answers, system Back on every screen, leaving the app in the middle and coming back, then sign-up until the e-mail code screen.",
+    "locale": "pt-BR",
+    "geo": [
+      -23.5505,
+      -46.6333
+    ],
+    "device": {
+      "name": "Pixel 6, Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "nora",
+    "platform": "android",
+    "profile": "Korean student, 23, trains in a basement gym with a bad connection. FREE account.",
+    "goal": "WEAK NETWORK: log in, open every tab, start and log a full workout, leave the app mid-workout and come back, finish it, then check History, Statistics, Friends and Inbox. Look for endless spinners, lost sets, double submits and missing error messages.",
+    "locale": "ko-KR",
+    "geo": [
+      37.5665,
+      126.978
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, flaky network",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark",
+      "network": "flaky"
+    }
+  },
+  {
+    "id": "ruth",
+    "platform": "android",
+    "profile": "Japanese retiree, 70, low vision, Android's largest font (200%). FREE account.",
+    "goal": "LARGEST TEXT on Android: log in, go through Home, Library, Programs, Statistics, Profile and settings, log a short workout with the player and its keypad, add a body measurement. Everything must stay readable and reachable.",
+    "locale": "ja-JP",
+    "geo": [
+      35.6762,
+      139.6503
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, 200% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 2.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "bruno",
+    "platform": "ios",
+    "profile": "Italian barista, 28, loves badges and sharing his progress. PREMIUM account with about four months of past workouts.",
+    "goal": "WRAPS + ACHIEVEMENTS (premium): play the yearly wrap from start to end, its card and every share format (open the share sheet, then cancel), the Monthly Wrap, all achievements, levels, streak and collectible cards. Check that the numbers agree with History and Statistics.",
+    "locale": "it-IT",
+    "geo": [
+      41.9028,
+      12.4964
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "felix",
+    "platform": "ios",
+    "profile": "Austrian powerlifter, 30, logs every set exactly. FREE account, never logged a workout.",
+    "goal": "PLAYER + KEYPAD on iPhone: your first workout ever. Log sets with the number keypad (- / + buttons, plates, the tick, intensity), supersets, add and remove sets, warm-up and drop sets, exercise video, minimise and return to the workout, rest timer, finish, then a second workout that reuses the last weights.",
+    "locale": "de-AT",
+    "geo": [
+      48.2082,
+      16.3738
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "adam",
+    "platform": "ios",
+    "profile": "British accountant, 45, careful with money and privacy. FREE account, never had Premium.",
+    "goal": "ACCOUNT + OFFERS (free): every offer and paywall you can find and whether its terms are clear (never buy), edit your profile and photo, units and language, privacy and legal pages, notifications, export; log out and in again and check nothing is lost. At the very end delete YOUR OWN account in the app and check what the app does next.",
+    "locale": "en-GB",
+    "geo": [
+      53.4808,
+      -2.2426
+    ],
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "oliver",
+    "platform": "android",
+    "profile": "German engineer, 41, brand-new phone with the newest Android. FREE account, never logged a workout.",
+    "goal": "NEWEST ANDROID: walk through every tab and most inner screens with the system Back (button and edge swipe), log one short workout and leave two sets unticked, then compare the summary, History and Statistics. Also try the exercise Library: search, filters, an exercise's video, history and records.",
+    "locale": "de-DE",
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "name": "Pixel 7, Android 16",
+      "profile": "pixel_7",
+      "android_api": 36,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "petr",
+    "platform": "android",
+    "profile": "Czech warehouse worker, 33, cheap older phone. FREE account, never logged a workout.",
+    "goal": "PROGRAMS FROM START TO END (free): browse and join a program, train its first day, move or skip a day, switch to another program, leave it, Start over; what is free and what is Premium must be clear. Then the calendar: plan a routine on a day and check the reminder settings.",
+    "locale": "cs-CZ",
+    "geo": [
+      49.1951,
+      16.6068
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  }
 ]
